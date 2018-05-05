@@ -3,7 +3,7 @@
 * Property 
 | Type Name | Type Description | Mandatory |
 | Com | String / Company Name| M |
-| File | String / File Path / The char '\' in the path must be changed to '\\' | M |
+| File | String / File Path / The char '\' must be changed to '\\' | M |
 | Worksheet| String | M |
 | Rate | Object {"Row" : Int, "Col" : Int" } / Excel Position | M |
 | Price| Object {"Row" : Int, "Col" : Int" } / Excel Position | M |
